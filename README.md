@@ -1,5 +1,11 @@
 # local-llm-audit
 
+> **Status:** Finished study. The four-test audit battery is reusable.
+>
+> **Family:** Research
+>
+> **Start here:** [methodology.md](methodology.md)
+
 **Gray-failure detection in agentic decomposition pipelines.**
 
 This repo documents a 4-test audit battery that catches silent compound failures in
